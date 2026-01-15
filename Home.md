@@ -2,6 +2,9 @@
 
 ##　使い方
 
-あなたの名前を入力して診断するボタンを押して下さい。
+<mark>あなたの名前を入力して診断するボタンを押して下さい。</mark>
 
 ### これはh3タグです。
+
+[こちらのリンクから遊べます。]
+(https://github.com/zzztentacion000-boop/assessment.html)
