@@ -8,3 +8,7 @@
 
 [こちらのリンクから遊べます。]
 (https://github.com/zzztentacion000-boop/assessment.html)
+
+## 診断結果
+
+[こちら](Results)
